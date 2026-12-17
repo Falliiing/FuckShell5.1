@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "FuckShell5.1",
+    "description": "让 DSH 的 AI 默认使用 Windows PowerShell 7（pwsh），不再使用 Windows PowerShell 5.1。宿主机没有 PowerShell 7 时提供官方安装服务（winget / MSI / ZIP），不删除 5.1，安装完成后 AI 立即切换到 PowerShell 7。"
+  }
+}

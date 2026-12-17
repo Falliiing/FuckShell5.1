@@ -1,0 +1,23 @@
+# FuckShell5.1 —— 让 DSH 的 AI 默认使用 Windows PowerShell 7（pwsh.exe）。
+# 客户端（设置 → 插件 → FuckShell5.1 的配置页）由同一包的 dsh.client 声明加载。
+- insert:
+    - id: dsh-fuckshell51
+      name: "dsh-fuckshell51"
+      config:
+        # 总开关
+        enabled: true
+        # 手动指定 pwsh.exe 的完整路径；留空则自动探测宿主机上的 PowerShell 7。
+        pwshPath: ""
+        # 宿主机没有 PowerShell 7 时自动安装：off | winget | msi | zip
+        # off（默认）只提示并提供安装入口；安装不会删除或修改 Windows PowerShell 5.1。
+        autoInstall: "off"
+        # 通过 DSH 自己的 shell 执行器实际运行一次探测命令，确认 AI 真的在用 PowerShell 7。
+        verify: true
+        # 向 AI 注入当前 Shell 的说明
+        systemPrompt: true
+        # 注册 AI 工具 fuckshell（status / rescan / install）
+        tool: true
+        # 注册斜杠命令 /fuckshell
+        command: true
+        # 注册设置页使用的 HTTP 路由 /api/fuckshell
+        route: true
