@@ -1,6 +1,6 @@
 # FuckShell5.1
 
-让 DSH 的 AI **默认使用 Windows PowerShell 7（`pwsh.exe`）**，而不是 Windows PowerShell 5.1。
+让 DSH 的 AI **默认使用 Windows PowerShell 7（`pwsh.exe`）**，而不是 Windows PowerShell 5.1。我去你妈的，这个傻吊AI他妈用Shell_7/cmd/py的语法去用shell-5.1导致一堆报错，这AI真他妈脑子不清白。
 
 - 包名：`dsh-fuckshell51`（插件显示名 **FuckShell5.1**）
 - 适配宿主：DSH 运行时 `0.3.0-rc.1`（DSH 44.11.5）
