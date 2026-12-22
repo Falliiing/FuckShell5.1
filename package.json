@@ -1,0 +1,43 @@
+{
+  "name": "dsh-fuckshell51",
+  "version": "1.1.0",
+  "description": "FuckShell5.1：让 DSH 的 AI 默认使用 Windows PowerShell 7（pwsh），宿主机没有时提供 winget / 官方 MSI / 官方 ZIP 安装服务，不删除 Windows PowerShell 5.1。核心逻辑由 C++ Node-API 原生模块实现。",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "pwsh7.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "package.json",
+    "native"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.1 || 0.3.0-rc.4",
+    "node": "^22.19 || >=24"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

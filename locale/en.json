@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "FuckShell5.1",
+    "description": "Make DSH's AI run its commands in Windows PowerShell 7 (pwsh) instead of Windows PowerShell 5.1. Installs PowerShell 7 from the official release (winget, MSI or ZIP) when the host has none, never removes 5.1, and switches the AI to PowerShell 7 immediately after installation."
+  }
+}
